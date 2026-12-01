@@ -25,7 +25,7 @@ BOLETIN.add(`
     buena medida el comportamiento diferenciado de la matrícula, la oferta privada y la infraestructura
     educativa disponible.</p>
 
-    <div class="source">Fuente: DATA.md · Ministerio de Educación – ESCALE · INEI, 2026.</div>
+    <div class="source">Fuente: Escale· Ministerio de Educación – ESCALE · INEI, 2026.</div>
   </section>
 `);
 
@@ -34,43 +34,62 @@ BOLETIN.add(`
     <div class="kicker">Capítulo I · Contexto</div>
     <h2>Contexto demográfico</h2>
     <div class="rule"></div>
-    <p>Según las proyecciones del INEI para este año, los distritos de <strong>Chorrillos y Santiago de
-    Surco</strong> concentran conjuntamente el <strong>63,8 %</strong> de la población total, configurándose
-    como los territorios de mayor peso demográfico. Esta concentración implica una alta demanda de servicios
-    educativos.</p>
+    <p>Según las proyecciones oficiales del INEI para 2026, la distribución poblacional de la jurisdicción presenta
+    una marcada concentración en dos distritos: <strong>Santiago de Surco</strong> lidera con el <strong>34,7 %</strong>
+    (más de un tercio del total) y <strong>Chorrillos</strong> le sigue con el <strong>29,6 %</strong>, configurándose
+    individualmente como los territorios con mayor presión sobre la oferta educativa. En un segundo nivel de peso
+    demográfico se ubican <strong>San Borja (10,6 %)</strong>, <strong>Miraflores (9,2 %)</strong> y
+    <strong>Surquillo (8,3 %)</strong>, mientras que <strong>San Luis (4,6 %)</strong> y <strong>Barranco (3,0 %)</strong>
+    registran las menores participaciones relativas del ámbito.</p>
 
     <div class="donut-block">
       <div class="legend" style="flex:1">
-        <div class="li"><span class="dot" style="background:#5c1229"></span>Chorrillos + Santiago de Surco <b>63,8 %</b></div>
-        <div class="li"><span class="dot" style="background:#8f2a4d"></span>San Borja <b>16,2 %</b></div>
-        <div class="li"><span class="dot" style="background:#b8688a"></span>Surquillo + Miraflores <b>≈ 14 %</b></div>
-        <div class="li"><span class="dot" style="background:#d5a9ba"></span>San Luis + Barranco <b>6 %</b></div>
+        <div class="li"><span class="dot" style="background:#4a0d20"></span>Santiago de Surco <b>34,7 %</b></div>
+        <div class="li"><span class="dot" style="background:#6b1631"></span>Chorrillos <b>29,6 %</b></div>
+        <div class="li"><span class="dot" style="background:#8f2a4d"></span>San Borja <b>10,6 %</b></div>
+        <div class="li"><span class="dot" style="background:#a8486c"></span>Miraflores <b>9,2 %</b></div>
+        <div class="li"><span class="dot" style="background:#be6b8b"></span>Surquillo <b>8,3 %</b></div>
+        <div class="li"><span class="dot" style="background:#d192ab"></span>San Luis <b>4,6 %</b></div>
+        <div class="li"><span class="dot" style="background:#e2bccb"></span>Barranco <b>3,0 %</b></div>
       </div>
     </div>
 
     <div class="bar-line">
-      <div class="bl-head"><span>Chorrillos + Surco</span><span>63,8 %</span></div>
-      <div class="bar-track"><div class="bar-seg" style="width:63.8%;background:#5c1229"></div></div>
+      <div class="bl-head"><span>Santiago de Surco</span><span>34,7 %</span></div>
+      <div class="bar-track"><div class="bar-seg" style="width:34.7%;background:#4a0d20"></div></div>
     </div>
     <div class="bar-line">
-      <div class="bl-head"><span>San Borja</span><span>16,2 %</span></div>
-      <div class="bar-track"><div class="bar-seg" style="width:16.2%;background:#8f2a4d"></div></div>
+      <div class="bl-head"><span>Chorrillos</span><span>29,6 %</span></div>
+      <div class="bar-track"><div class="bar-seg" style="width:29.6%;background:#6b1631"></div></div>
     </div>
     <div class="bar-line">
-      <div class="bl-head"><span>Surquillo + Miraflores</span><span>≈ 14 %</span></div>
-      <div class="bar-track"><div class="bar-seg" style="width:14%;background:#b8688a"></div></div>
+      <div class="bl-head"><span>San Borja</span><span>10,6 %</span></div>
+      <div class="bar-track"><div class="bar-seg" style="width:10.6%;background:#8f2a4d"></div></div>
     </div>
     <div class="bar-line">
-      <div class="bl-head"><span>San Luis + Barranco</span><span>6 %</span></div>
-      <div class="bar-track"><div class="bar-seg" style="width:6%;background:#d5a9ba"></div></div>
+      <div class="bl-head"><span>Miraflores</span><span>9,2 %</span></div>
+      <div class="bar-track"><div class="bar-seg" style="width:9.2%;background:#a8486c"></div></div>
+    </div>
+    <div class="bar-line">
+      <div class="bl-head"><span>Surquillo</span><span>8,3 %</span></div>
+      <div class="bar-track"><div class="bar-seg" style="width:8.3%;background:#be6b8b"></div></div>
+    </div>
+    <div class="bar-line">
+      <div class="bl-head"><span>San Luis</span><span>4,6 %</span></div>
+      <div class="bar-track"><div class="bar-seg" style="width:4.6%;background:#d192ab"></div></div>
+    </div>
+    <div class="bar-line">
+      <div class="bl-head"><span>Barranco</span><span>3,0 %</span></div>
+      <div class="bar-track"><div class="bar-seg" style="width:3.0%;background:#e2bccb"></div></div>
     </div>
 
-    <p class="small" style="margin-top:.8em">El análisis histórico 2007-2026 evidencia un crecimiento sostenido
-    en Chorrillos y Surco; un crecimiento intermedio en San Borja y Surquillo; y una tendencia de estancamiento
-    o ligera disminución en Miraflores, San Luis y Barranco, asociada a procesos de densificación urbana,
-    migración y cambios en el uso residencial del suelo.</p>
+    <p class="small" style="margin-top:.8em">La evolución intercensal y proyectada (2007-2026) refleja dinámicas
+    diferenciadas por distrito: <strong>Santiago de Surco</strong> y <strong>Chorrillos</strong> sostienen la mayor
+    expansión absoluta; <strong>Miraflores</strong> y <strong>San Borja</strong> mantienen un crecimiento moderado
+    impulsado por la densificación residencial vertical; <strong>Surquillo</strong> muestra una expansión leve;
+    mientras que <strong>San Luis</strong> y <strong>Barranco</strong> presentan un crecimiento bajo o de
+    estabilización demográfica debido a su reducida extensión territorial y consolidación urbana.</p>
 
-    <div class="source">Fuente: INEI – Perú: Población Total Proyectada al 30 de junio, 2026.</div>
+    <div class="source">Fuente: INEI – Perú: Estimaciones y Proyecciones de Población por Departamento, Provincia y Distrito, 2026 (UGEL 07).</div>
   </section>
 `);
-
