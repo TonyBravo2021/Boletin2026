@@ -132,14 +132,18 @@ BOLETIN.add(`
     los cuales <strong>723 corresponden a la gestión privada (68,7 %)</strong> y <strong>330 a la gestión
     pública (31,3 %)</strong>. Este indicador incluye ETP y PRONOEI.</p>
 
-    <div class="donut-block">
-      <div class="donut" data-priv="68.73" data-pub="31.27" data-center="68,7%" data-sub="Privada"></div>
-      <div class="legend">
-        <div class="li"><span class="dot" style="background:var(--azulino)"></span>Privada — <b>723</b> · 68,73 %</div>
-        <div class="li"><span class="dot" style="background:var(--rojizo)"></span>Pública — <b>330</b> · 31,27 %</div>
-        <div class="li" style="margin-top:.4em;color:#8a94a3">Total locales <b>1 052</b></div>
-      </div>
+<div class="donut-block">
+  <div class="donut" data-priv="68.73" data-pub="31.27" data-center="68,7%" data-sub="Privada"></div>
+  <div class="legend">
+    <div class="li"><span class="dot" style="background:var(--azulino)"></span>Privada — <b>723</b> · 68,73 %</div>
+    <div class="li"><span class="dot" style="background:var(--rojizo)"></span>Pública — <b>330</b>
+      <b style="background:var(--rojizo);color:#fff;border-radius:50%;padding:0 .4em;font-size:.7em;vertical-align:super">1</b> · 31,27 %</div>
+    <div class="li" style="margin-top:.4em;color:#8a94a3">Total locales <b>1 052</b></div>
+    <div style="margin-top:.8em;padding:.6em .8em;border-left:4px solid var(--rojizo);border-radius:0 10px 10px 0;background:rgba(214,69,65,.08);font-size:.82em;color:#4a5568">
+      <b style="font-size:1.6em;color:var(--rojizo);margin-right:.3em">137</b>locales escolares corresponden a los <b>PRONOIE</b>.
     </div>
+  </div>
+</div>
 
     <table>
       <thead>
