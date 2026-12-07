@@ -154,8 +154,7 @@ BOLETIN.add(`
       </tbody>
     </table>
 
-    <div class="note">Si se excluye Educación Técnico Productiva, la Educación Básica concentra 993 locales:
-    681 privados y 313 públicos.</div>
+    <div class="note">En EBR están incluidos 167 PRONOEI.</div>
 
     <div class="source">Fuente: DATA.md – Recuento distinto de locales escolares.</div>
   </section>
